@@ -1,0 +1,10 @@
+match_id,date,home_team,away_team,home_score,away_score,venue,attendance,referee
+1,2024-10-01,Manchester United,Liverpool,2,1,Old Trafford,75000,Michael Oliver
+2,2024-10-05,Chelsea,Arsenal,1,1,Stamford Bridge,40000,Anthony Taylor
+3,2024-10-08,Manchester City,Tottenham,3,0,Etihad Stadium,55000,Martin Atkinson
+4,2024-10-12,Arsenal,Manchester United,2,2,Emirates Stadium,60000,Craig Pawson
+5,2024-10-15,Liverpool,Chelsea,4,1,Anfield,53000,Paul Tierney
+6,2024-10-19,Tottenham,Manchester City,1,2,Tottenham Hotspur Stadium,62000,Michael Oliver
+7,2024-10-22,Arsenal,Liverpool,3,2,Emirates Stadium,60000,Anthony Taylor
+8,2024-10-26,Manchester United,Chelsea,1,0,Old Trafford,75000,Martin Atkinson
+

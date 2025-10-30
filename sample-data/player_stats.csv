@@ -1,0 +1,42 @@
+match_id,player_id,player_name,team,position,minutes_played,goals,assists,shots,shots_on_target,passes_completed,passes_attempted,pass_accuracy,tackles,interceptions,fouls_committed,yellow_cards,red_cards,distance_covered_km
+1,101,Marcus Rashford,Manchester United,Forward,90,1,1,5,3,42,48,87.5,1,0,2,0,0,11.2
+1,102,Bruno Fernandes,Manchester United,Midfielder,90,0,1,3,1,68,75,90.7,3,2,1,1,0,12.5
+1,103,Mohamed Salah,Liverpool,Forward,90,1,0,6,4,35,42,83.3,0,1,1,0,0,10.8
+1,104,Virgil van Dijk,Liverpool,Defender,90,0,0,1,0,72,78,92.3,4,3,1,0,0,9.5
+1,105,Casemiro,Manchester United,Midfielder,90,1,0,2,1,55,62,88.7,6,4,3,1,0,11.8
+2,201,Cole Palmer,Chelsea,Forward,85,1,0,4,2,38,45,84.4,1,0,1,0,0,10.5
+2,202,Bukayo Saka,Arsenal,Forward,90,0,1,5,3,41,48,85.4,2,1,0,0,0,11.3
+2,203,Declan Rice,Arsenal,Midfielder,90,0,0,2,1,78,85,91.8,5,3,2,1,0,12.1
+2,204,Enzo Fernandez,Chelsea,Midfielder,90,0,0,3,1,82,90,91.1,4,2,1,0,0,11.9
+2,205,Gabriel Martinelli,Arsenal,Forward,75,1,0,3,2,28,35,80.0,1,0,2,0,0,9.8
+3,301,Erling Haaland,Manchester City,Forward,90,2,0,7,5,23,28,82.1,0,0,1,0,0,9.5
+3,302,Kevin De Bruyne,Manchester City,Midfielder,85,0,2,4,2,65,72,90.3,2,1,0,0,0,11.7
+3,303,Son Heung-min,Tottenham,Forward,90,0,0,4,1,32,40,80.0,1,1,2,1,0,10.9
+3,304,Rodri,Manchester City,Midfielder,90,1,0,2,1,88,95,92.6,6,5,2,0,0,12.3
+3,305,Cristian Romero,Tottenham,Defender,90,0,0,0,0,58,65,89.2,5,2,3,1,0,10.2
+4,102,Bruno Fernandes,Manchester United,Midfielder,90,1,0,5,3,62,70,88.6,2,1,2,0,0,12.1
+4,101,Marcus Rashford,Manchester United,Forward,80,0,1,3,1,35,42,83.3,0,0,1,0,0,10.3
+4,202,Bukayo Saka,Arsenal,Forward,90,1,1,6,4,45,52,86.5,1,2,1,0,0,11.5
+4,203,Declan Rice,Arsenal,Midfielder,90,0,0,1,0,85,92,92.4,6,4,1,1,0,12.5
+4,401,Martin Odegaard,Arsenal,Midfielder,90,1,0,4,2,70,78,89.7,3,2,0,0,0,11.8
+5,103,Mohamed Salah,Liverpool,Forward,90,2,1,8,6,38,45,84.4,0,1,1,0,0,11.2
+5,501,Darwin Nunez,Liverpool,Forward,75,1,0,5,3,22,30,73.3,1,0,2,1,0,10.1
+5,502,Alexis Mac Allister,Liverpool,Midfielder,90,0,2,3,2,72,80,90.0,4,3,1,0,0,12.0
+5,201,Cole Palmer,Chelsea,Forward,90,1,0,6,3,42,50,84.0,1,0,2,0,0,10.8
+5,204,Enzo Fernandez,Chelsea,Midfielder,90,0,1,2,1,78,88,88.6,3,2,2,1,0,11.6
+6,303,Son Heung-min,Tottenham,Forward,90,1,0,5,2,35,43,81.4,2,1,1,0,0,10.7
+6,601,James Maddison,Tottenham,Midfielder,85,0,1,4,2,58,68,85.3,2,2,2,1,0,11.2
+6,301,Erling Haaland,Manchester City,Forward,90,1,0,6,4,20,25,80.0,0,0,0,0,0,9.3
+6,302,Kevin De Bruyne,Manchester City,Midfielder,90,0,1,5,3,68,75,90.7,1,2,1,0,0,11.9
+6,304,Rodri,Manchester City,Midfielder,90,1,0,3,2,92,98,93.9,7,4,1,0,0,12.6
+7,202,Bukayo Saka,Arsenal,Forward,90,1,1,7,5,40,48,83.3,1,0,1,0,0,11.4
+7,401,Martin Odegaard,Arsenal,Midfielder,90,1,1,5,3,75,82,91.5,2,3,0,0,0,12.0
+7,205,Gabriel Martinelli,Arsenal,Forward,85,1,0,4,3,32,38,84.2,2,1,2,1,0,10.5
+7,103,Mohamed Salah,Liverpool,Forward,90,1,1,6,4,36,44,81.8,0,1,2,0,0,11.0
+7,502,Alexis Mac Allister,Liverpool,Midfielder,90,1,0,3,2,70,78,89.7,5,2,3,1,0,11.8
+8,101,Marcus Rashford,Manchester United,Forward,90,0,1,4,2,38,46,82.6,1,0,1,0,0,10.9
+8,102,Bruno Fernandes,Manchester United,Midfielder,90,1,0,6,3,65,73,89.0,3,2,2,1,0,12.3
+8,105,Casemiro,Manchester United,Midfielder,90,0,0,1,1,60,68,88.2,8,5,4,1,0,11.9
+8,201,Cole Palmer,Chelsea,Forward,90,0,0,5,2,40,48,83.3,0,1,1,0,0,10.6
+8,204,Enzo Fernandez,Chelsea,Midfielder,90,0,0,4,1,80,90,88.9,4,3,2,0,0,12.1
+
